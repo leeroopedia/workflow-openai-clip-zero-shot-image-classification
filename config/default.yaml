@@ -1,0 +1,26 @@
+# CLIP Zero-Shot Image Classification Configuration
+
+# Model settings
+model:
+  # Available: RN50, RN101, RN50x4, RN50x16, RN50x64, ViT-B/32, ViT-B/16, ViT-L/14, ViT-L/14@336px
+  name: "ViT-B/32"
+  # Device: "cuda", "cpu", or "auto" (auto-detect)
+  device: "auto"
+  # Whether to use JIT-traced model
+  jit: false
+  # Download directory for model checkpoints (null = ~/.cache/clip)
+  download_root: null
+
+# Inference settings
+inference:
+  # Prompt template for class labels (use {} as placeholder for class name)
+  prompt_template: "a photo of a {}"
+  # Number of top predictions to return
+  top_k: 5
+  # Whether to return probabilities (softmax) or raw logit scores
+  return_probabilities: true
+
+# Logging
+logging:
+  level: "INFO"
+  format: "%(asctime)s | %(levelname)s | %(name)s | %(message)s"

@@ -1,0 +1,16 @@
+# Animal class labels for zero-shot classification
+dog
+cat
+bird
+fish
+horse
+elephant
+lion
+tiger
+bear
+rabbit
+snake
+turtle
+frog
+monkey
+dolphin

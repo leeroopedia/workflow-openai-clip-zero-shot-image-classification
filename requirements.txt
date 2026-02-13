@@ -1,0 +1,7 @@
+ftfy
+packaging
+regex
+tqdm
+torch>=1.7.1
+torchvision
+Pillow

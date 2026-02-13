@@ -1,0 +1,11 @@
+# Vehicle class labels for zero-shot classification
+car
+truck
+motorcycle
+bicycle
+bus
+airplane
+helicopter
+boat
+train
+scooter
